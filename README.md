@@ -109,10 +109,4 @@ The project includes a production-grade `Jenkinsfile` that automates:
 ### Analysis Results (D3.js Treemap)
 ![Results](photo/3.png)
 
-### Built-in Insights
-> "Spotting bloat has never been more satisfying."
 
----
-
-## 🛡️ License
-Distrubuted under the MIT License. See `LICENSE` for more information.
